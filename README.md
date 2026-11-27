@@ -133,4 +133,4 @@ Developed as part of a Java Full Stack Development project.
 
 ## Dashboard Preview
 
-![FraudShield Dashboard](screenshots/dashboard.png)
+![FraudShield Dashboard](screenshots/dash-board.png)
