@@ -1,0 +1,440 @@
+
+.transactions-page {
+    width: 100%;
+    padding: 25px 0;
+    color: #1e293b;
+}
+
+.transactions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.transactions-header h1 {
+    font-size: 27px;
+    margin: 0 0 7px;
+    font-weight: 700;
+}
+
+.transactions-header p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+}
+
+.refresh-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.refresh-button:hover {
+    background: #1d4ed8;
+}
+
+.refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.transaction-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.transaction-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.transaction-summary-card > svg {
+    color: #2563eb;
+    background: #eff6ff;
+    padding: 10px;
+    box-sizing: content-box;
+    border-radius: 10px;
+}
+
+.transaction-summary-card p {
+    margin: 0 0 7px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.transaction-summary-card h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #0f172a;
+}
+
+.transactions-panel {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.transaction-toolbar {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.transaction-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 0 12px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.transaction-search svg {
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+.transaction-search input {
+    width: 100%;
+    padding: 11px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #1e293b;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.transaction-search input::placeholder {
+    color: #94a3b8;
+}
+
+.transaction-toolbar select {
+    padding: 11px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    color: #334155;
+    outline: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.transaction-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.transaction-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 15px 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.transaction-table td {
+    padding: 15px 12px;
+    font-size: 13px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.transaction-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.amount-cell {
+    font-weight: 600;
+    color: #0f172a !important;
+}
+
+.transaction-badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.transaction-badge.success {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.transaction-badge.failed {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+.transaction-badge.high_risk {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+.transaction-badge.medium_risk {
+    color: #b45309;
+    background: #fef3c7;
+}
+
+.transaction-badge.low_risk {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.transaction-message,
+.transaction-error,
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+}
+
+.transaction-error {
+    color: #dc2626;
+}
+
+.transaction-footer {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+@media (max-width: 800px) {
+    .transaction-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .transaction-search {
+        flex-basis: 100%;
+    }
+
+    .transaction-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .transactions-header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .transactions-panel {
+        padding: 12px;
+    }
+}
+
+/* Fix topbar search input background */
+.topbar .search-box {
+    background: #ffffff !important;
+}
+
+.topbar .search-box input {
+    background: #ffffff !important;
+    color: #1f2937 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.topbar .search-box input::placeholder {
+    color: #9ca3af !important;
+    opacity: 1;
+}
+
+.topbar .search-box svg {
+    color: #64748b;
+}
+
+/* =========================================
+   TRANSACTIONS PAGE - DARK MODE
+========================================= */
+
+body.dark-theme .transactions-page {
+    background: transparent !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme .transactions-header h1 {
+    color: #f1f5f9 !important;
+}
+
+body.dark-theme .transactions-header p {
+    color: #94a3b8 !important;
+}
+
+/* Summary cards */
+
+body.dark-theme .transaction-summary-card {
+    background: #151f30 !important;
+    border-color: #29364a !important;
+    box-shadow: none !important;
+}
+
+body.dark-theme .transaction-summary-card p {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .transaction-summary-card h2 {
+    color: #f1f5f9 !important;
+}
+
+body.dark-theme .transaction-summary-card > svg {
+    background: #1e3a5f !important;
+    color: #60a5fa !important;
+}
+
+/* Transactions panel */
+
+body.dark-theme .transactions-panel {
+    background: #151f30 !important;
+    border-color: #29364a !important;
+    box-shadow: none !important;
+}
+
+/* Search */
+
+body.dark-theme .transaction-search {
+    background: #1e293b !important;
+    border-color: #3b4a60 !important;
+}
+
+body.dark-theme .transaction-search input {
+    background: transparent !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme .transaction-search input::placeholder {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .transaction-search svg {
+    color: #94a3b8 !important;
+}
+
+/* Filter dropdown */
+
+body.dark-theme .transaction-toolbar select {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+    border-color: #3b4a60 !important;
+}
+
+/* Transaction table */
+
+body.dark-theme .transaction-table {
+    background: #151f30 !important;
+}
+
+body.dark-theme .transaction-table th {
+    background: #1e293b !important;
+    color: #cbd5e1 !important;
+    border-color: #334155 !important;
+}
+
+body.dark-theme .transaction-table td {
+    background: #151f30 !important;
+    color: #cbd5e1 !important;
+    border-color: #29364a !important;
+}
+
+body.dark-theme .transaction-table tbody tr:hover td {
+    background: #1e293b !important;
+}
+
+body.dark-theme .transaction-table .amount-cell {
+    color: #f1f5f9 !important;
+}
+
+/* Keep status badges readable */
+
+body.dark-theme .transaction-badge.success {
+    background: #14532d !important;
+    color: #86efac !important;
+}
+
+body.dark-theme .transaction-badge.failed,
+body.dark-theme .transaction-badge.high_risk {
+    background: #7f1d1d !important;
+    color: #fecaca !important;
+}
+
+body.dark-theme .transaction-badge.medium_risk {
+    background: #78350f !important;
+    color: #fde68a !important;
+}
+
+body.dark-theme .transaction-badge.low_risk {
+    background: #14532d !important;
+    color: #86efac !important;
+}
+
+/* Messages and footer */
+
+body.dark-theme .transaction-message,
+body.dark-theme .empty-message {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .transaction-error {
+    color: #fca5a5 !important;
+}
+
+body.dark-theme .transaction-footer {
+    border-color: #29364a !important;
+    color: #94a3b8 !important;
+}
+
+/* Topbar search - dark mode override */
+
+body.dark-theme .topbar .search-box {
+    background: #151f30 !important;
+    border-color: #29364a !important;
+}
+
+body.dark-theme .topbar .search-box input {
+    background: #151f30 !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme .topbar .search-box input::placeholder {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .topbar .search-box svg {
+    color: #94a3b8 !important;
+}

@@ -1,0 +1,383 @@
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 28px 0 20px;
+}
+
+.page-heading h1 {
+    color: #172554;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.page-heading p,
+.accounts-toolbar p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.customer-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.accounts-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.accounts-toolbar h3 {
+    color: #172554;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.accounts-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 270px;
+    padding: 11px 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+}
+
+.accounts-search svg {
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+.accounts-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #172033;
+    font-size: 13px;
+}
+
+.accounts-search input::placeholder {
+    color: #94a3b8;
+}
+
+.account-status {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.account-status.active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.account-status.inactive,
+.account-status.closed,
+.account-status.blocked {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+@media (max-width: 900px) {
+    .customer-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .page-heading,
+    .accounts-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .accounts-search {
+        width: 100%;
+    }
+
+    .customer-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   ACCOUNTS PAGE - DARK MODE
+========================================= */
+
+/* Page headings */
+
+body.dark-theme .page-heading h1 {
+    color: #f1f5f9 !important;
+}
+
+body.dark-theme .page-heading p,
+body.dark-theme .accounts-toolbar p {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .accounts-toolbar h3 {
+    color: #e2e8f0 !important;
+}
+
+/* Summary cards */
+
+body.dark-theme .customer-summary-card {
+    background: #151f30 !important;
+    border-color: #29364a !important;
+    box-shadow: none !important;
+}
+
+body.dark-theme .customer-summary-card span {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .customer-summary-card h2 {
+    color: #f1f5f9 !important;
+}
+
+/* Accounts panel */
+
+body.dark-theme .customers-panel {
+    background: #151f30 !important;
+    border-color: #29364a !important;
+    box-shadow: none !important;
+}
+
+/* Search box */
+
+body.dark-theme .accounts-search {
+    background: #1e293b !important;
+    border-color: #3b4a60 !important;
+}
+
+body.dark-theme .accounts-search input {
+    background: transparent !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme .accounts-search input::placeholder {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme .accounts-search svg {
+    color: #94a3b8 !important;
+}
+
+/* Accounts table */
+
+body.dark-theme .customers-table th {
+    background: #1e293b !important;
+    color: #cbd5e1 !important;
+    border-color: #334155 !important;
+}
+
+body.dark-theme .customers-table td {
+    background: #151f30 !important;
+    color: #cbd5e1 !important;
+    border-color: #29364a !important;
+}
+
+body.dark-theme .customers-table tbody tr:hover td {
+    background: #1e293b !important;
+}
+
+/* Account status badges */
+
+body.dark-theme .account-status {
+    background: #334155 !important;
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .account-status.active {
+    background: #14532d !important;
+    color: #86efac !important;
+}
+
+body.dark-theme .account-status.inactive,
+body.dark-theme .account-status.closed,
+body.dark-theme .account-status.blocked {
+    background: #7f1d1d !important;
+    color: #fecaca !important;
+}
+
+/* ACCOUNTS PAGE IMPROVEMENTS */
+
+.accounts-page-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.account-add-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.account-add-btn:hover {
+    background: #1d4ed8;
+}
+
+.accounts-summary {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.account-balance-total {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+}
+
+.accounts-toolbar-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.account-status-filter {
+    min-width: 125px;
+    padding: 10px;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    background: white;
+    color: #334155;
+    outline: none;
+}
+
+.account-detail-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.account-detail-list div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.account-detail-list small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.account-detail-list strong {
+    color: #1e293b;
+    overflow-wrap: anywhere;
+}
+
+.customer-modal form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    color: #1e293b;
+    font: inherit;
+    outline: none;
+}
+
+.customer-modal form select:focus {
+    border-color: #2563eb;
+}
+
+.customer-modal form input:disabled {
+    background: #f1f5f9;
+    cursor: not-allowed;
+}
+
+/* DARK MODE */
+
+body.dark-theme .account-status-filter {
+    background: #172033;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+body.dark-theme .account-detail-list div {
+    background: #172033;
+    border-color: #334155;
+}
+
+body.dark-theme .account-detail-list small {
+    color: #94a3b8;
+}
+
+body.dark-theme .account-detail-list strong {
+    color: #f1f5f9;
+}
+
+body.dark-theme .customer-modal form select {
+    background: #0f172a;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+body.dark-theme .customer-modal form input:disabled {
+    background: #263449;
+}
+
+@media (max-width: 1100px) {
+    .accounts-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    .accounts-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .accounts-toolbar-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .accounts-search,
+    .account-status-filter {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .accounts-table {
+        min-width: 950px;
+    }
+}
+
+@media (max-width: 500px) {
+    .accounts-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .accounts-page-actions {
+        flex-wrap: wrap;
+    }
+
+    .account-detail-list {
+        grid-template-columns: 1fr;
+    }
+}

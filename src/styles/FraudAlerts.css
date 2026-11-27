@@ -1,0 +1,490 @@
+
+/* ==============================
+   FRAUD SUMMARY CARDS
+================================ */
+
+.fraud-summary {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0 25px;
+}
+
+.fraud-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 85px;
+    padding: 14px 16px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.fraud-summary-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fraud-summary-icon.total {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.fraud-summary-icon.high {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.fraud-summary-icon.medium {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.fraud-summary-icon.low {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.fraud-summary-icon.open {
+    background: #fefce8;
+    color: #ca8a04;
+}
+
+.fraud-summary-card p {
+    color: #64748b;
+    font-size: 12px;
+    margin: 0 0 4px;
+}
+
+.fraud-summary-card h2 {
+    color: #172033;
+    font-size: 21px;
+    margin: 0;
+}
+
+.fraud-summary-card small {
+    display: block;
+    color: #64748b;
+    font-size: 10px;
+    margin-top: 3px;
+}
+
+/* ==============================
+   FRAUD ALERT PANEL
+================================ */
+
+.fraud-panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 13px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* ==============================
+   TOOLBAR AND SEARCH
+================================ */
+
+.fraud-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.fraud-search {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 13px;
+    height: 42px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #64748b;
+}
+
+.fraud-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: #ffffff;
+    color: #1f2937;
+    font-size: 13px;
+}
+
+.fraud-search input::placeholder {
+    color: #9ca3af;
+}
+
+.fraud-toolbar select,
+.fraud-update-control select {
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    outline: none;
+    font-size: 13px;
+}
+
+/* ==============================
+   FRAUD ALERT TABLE
+================================ */
+
+.fraud-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.fraud-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1050px;
+    text-align: left;
+}
+
+.fraud-table th {
+    padding: 15px 12px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.fraud-table td {
+    padding: 16px 12px;
+    color: #334155;
+    font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.fraud-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.fraud-description {
+    max-width: 230px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   RISK AND STATUS BADGES
+================================ */
+
+.fraud-badge,
+.fraud-status {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.fraud-badge.high_risk {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.fraud-badge.medium_risk {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.fraud-badge.low_risk {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.fraud-status.open {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.fraud-status.investigating {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.fraud-status.resolved {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* ==============================
+   UPDATE STATUS CONTROLS
+================================ */
+
+.fraud-update-control {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.fraud-update-control select {
+    max-width: 125px;
+}
+
+.fraud-update-control button {
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 10px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.fraud-update-control button:hover {
+    background: #1d4ed8;
+}
+
+.fraud-update-control button:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+/* ==============================
+   LOW RISK INFORMATION
+================================ */
+
+.low-risk-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 20px;
+    margin: 18px 0;
+    border-radius: 10px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+.low-risk-information p {
+    margin-top: 5px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   MESSAGES
+================================ */
+
+.fraud-message,
+.fraud-error,
+.fraud-success {
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.fraud-message {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.fraud-error {
+    color: #b91c1c;
+    background: #fef2f2;
+}
+
+.fraud-success {
+    color: #15803d;
+    background: #f0fdf4;
+}
+
+.fraud-empty {
+    text-align: center;
+    padding: 35px !important;
+    color: #64748b !important;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+.fraud-footer {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e7eb;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ==============================
+   REFRESH BUTTON
+================================ */
+
+.refresh-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ==============================
+   DARK MODE
+================================ */
+
+body.dark-theme .fraud-summary-card,
+body.dark-theme .fraud-panel {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+body.dark-theme .fraud-summary-card h2 {
+    color: #f1f5f9;
+}
+
+body.dark-theme .fraud-summary-card p,
+body.dark-theme .fraud-summary-card small {
+    color: #94a3b8;
+}
+
+body.dark-theme .fraud-summary-icon.low {
+    background: #14532d;
+    color: #86efac;
+}
+
+body.dark-theme .fraud-search,
+body.dark-theme .fraud-search input,
+body.dark-theme .fraud-toolbar select,
+body.dark-theme .fraud-update-control select {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-color: #475569;
+}
+
+body.dark-theme .fraud-table th {
+    background: #0f172a;
+    color: #cbd5e1;
+    border-color: #334155;
+}
+
+body.dark-theme .fraud-table td {
+    color: #cbd5e1;
+    border-color: #334155;
+}
+
+body.dark-theme .fraud-table tbody tr:hover {
+    background: #263449;
+}
+
+body.dark-theme .low-risk-information {
+    background: #142c20;
+    border-color: #27613b;
+    color: #bbf7d0;
+}
+
+body.dark-theme .fraud-footer {
+    border-color: #334155;
+    color: #94a3b8;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1100px) {
+    .fraud-summary {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    .fraud-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .fraud-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .fraud-panel {
+        padding: 13px;
+    }
+
+    .fraud-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .fraud-toolbar select {
+        width: 100%;
+    }
+}
+
+
+/* EXPORT BUTTON */
+.fraud-heading-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.export-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border: 1px solid #2563eb;
+    background: #ffffff;
+    color: #2563eb;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.export-button:hover {
+    background: #eff6ff;
+}
+
+.export-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+body.dark-theme .export-button {
+    background: #1e293b;
+    color: #93c5fd;
+    border-color: #3b82f6;
+}
+
+body.dark-theme .export-button:hover {
+    background: #263449;
+}
+
+@media (max-width: 600px) {
+    .fraud-heading-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}

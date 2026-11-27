@@ -1,0 +1,220 @@
+
+/* =================================
+   FRAUDSHIELD GLOBAL APP STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+    overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+.app-container {
+    min-height: 100vh;
+    width: 100%;
+}
+
+.page-container {
+    width: 100%;
+    padding: 24px;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.page-heading h1 {
+    color: #172554;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.page-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+@media (max-width: 700px) {
+    .page-container {
+        padding: 16px;
+    }
+
+    .page-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* =================================
+   FRAUDSHIELD GLOBAL DARK THEME
+================================= */
+
+body.dark-theme {
+    background: #0b1220 !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme #root,
+body.dark-theme #root > *,
+body.dark-theme .app-theme-dark {
+    background: #0b1220 !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme .dashboard-container,
+body.dark-theme .main-content,
+body.dark-theme .page-container {
+    background: #0b1220 !important;
+    color: #e2e8f0 !important;
+}
+
+/* Sidebar */
+
+body.dark-theme .sidebar {
+    background: #111c2e !important;
+    color: #e2e8f0 !important;
+}
+
+/* Topbar and cards */
+
+body.dark-theme .topbar,
+body.dark-theme .stat-card,
+body.dark-theme .chart-card,
+body.dark-theme .password-change-card,
+body.dark-theme .settings-card,
+body.dark-theme .content-card,
+body.dark-theme .table-container,
+body.dark-theme .transactions-table-container,
+body.dark-theme .customers-table-container,
+body.dark-theme .accounts-table-container,
+body.dark-theme .alerts-table-container {
+    background: #151f30 !important;
+    color: #e2e8f0 !important;
+    border-color: #29364a !important;
+    box-shadow: none;
+}
+
+/* Headings and text */
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme label {
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme p,
+body.dark-theme small {
+    color: #a7b4c8 !important;
+}
+
+/* Tables */
+
+body.dark-theme table,
+body.dark-theme thead,
+body.dark-theme tbody {
+    background: #151f30 !important;
+    color: #e2e8f0 !important;
+}
+
+body.dark-theme th {
+    background: #1e293b !important;
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme td {
+    background: #151f30 !important;
+    color: #e2e8f0 !important;
+    border-color: #29364a !important;
+}
+
+body.dark-theme tr:hover td {
+    background: #1e293b !important;
+}
+
+/* Form fields */
+
+body.dark-theme input,
+body.dark-theme select,
+body.dark-theme textarea {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+    border-color: #3b4a60 !important;
+}
+
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder {
+    color: #94a3b8 !important;
+}
+
+/* Password fields */
+
+body.dark-theme .password-input-wrapper {
+    background: #1e293b !important;
+    border-color: #3b4a60 !important;
+}
+
+body.dark-theme .password-input-wrapper input,
+body.dark-theme .password-input-wrapper button {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+
+/* Profile edit fields */
+
+body.dark-theme .profile-edit-input {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+    border-color: #3b4a60 !important;
+}
+
+/* Settings panels */
+
+body.dark-theme .settings-content,
+body.dark-theme .settings-panel,
+body.dark-theme .settings-section {
+    background: #151f30 !important;
+    color: #e2e8f0 !important;
+    border-color: #29364a !important;
+}
+
+/* Dividers */
+
+body.dark-theme hr {
+    border-color: #29364a !important;
+}
