@@ -134,3 +134,5 @@ Developed as part of a Java Full Stack Development project.
 
 ## Dashboard Preview
 ![FraudShield Dashboard](screenshots/Dash-board.png)
+## Transactions Preview
+![FraudShield Transactions](screenshots/Transaction.png)
