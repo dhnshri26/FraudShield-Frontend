@@ -131,6 +131,6 @@ This project demonstrates practical frontend development skills, React component
 Developed as part of a Java Full Stack Development project.
 
 
-## Dashboard Preview
 
-![FraudShield Dashboard](screenshots/dash-board.png)
+## Dashboard Preview
+![FraudShield Dashboard](screenshots/Dash-board.png)
