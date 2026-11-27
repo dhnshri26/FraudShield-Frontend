@@ -140,3 +140,5 @@ Developed as part of a Java Full Stack Development project.
 ![FraudShield Fraud Alerts](screenshots/FraudAlerts.png)
 ## Customers Preview
 ![FraudShield Customers](screenshots/Customers.png)
+## Accounts Preview
+![FraudShield Accounts](screenshots/Account.png)
