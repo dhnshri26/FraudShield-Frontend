@@ -1,16 +1,131 @@
-# React + Vite
+# FraudShield – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FraudShield Frontend is the React-based user interface for the Financial Transaction Monitoring System. It provides an interactive dashboard to monitor transactions, customers, accounts, and fraud alerts.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User login interface.
+- Interactive dashboard.
+- Transaction listing and monitoring.
+- Transaction search and filtering.
+- Fraud alerts management.
+- Customer management.
+- Bank account management.
+- Profile and password settings.
+- Light and dark theme.
+- Responsive page layouts.
+- API integration with Spring Boot backend.
 
-## React Compiler
+## Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Axios
+- React Router
+- Recharts
+- Lucide React
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+fraudshield-frontend/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── PageFooter.jsx
+│   │   ├── Sidebar.jsx
+│   │   └── StateCard.jsx
+│   │
+│   ├── pages/
+│   │   ├── Accounts.jsx
+│   │   ├── Customers.jsx
+│   │   ├── Dashboard.jsx
+│   │   ├── FraudAlerts.jsx
+│   │   ├── Login.jsx
+│   │   ├── Settings.jsx
+│   │   └── Transactions.jsx
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── styles/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── package.json
+└── vite.config.js
+```
+
+## Prerequisites
+
+- Node.js
+- npm
+- Running FraudShield Spring Boot backend
+
+## How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/dhnshri26/FraudShield-Frontend.git
+```
+
+2. Open the project folder:
+
+```bash
+cd FraudShield-Frontend
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the application in your browser:
+
+```text
+http://localhost:5173
+```
+
+## Backend Integration
+
+The frontend communicates with the Spring Boot backend through REST APIs.
+
+Default API base URL:
+
+```text
+http://localhost:8080/api
+```
+
+Make sure the backend server and MySQL database are running before using the application.
+
+## Main Modules
+
+- Dashboard
+- Transactions
+- Fraud Alerts
+- Customers
+- Accounts
+- Settings
+
+## Project Purpose
+
+This project demonstrates practical frontend development skills, React component architecture, API integration, state management, and modern user interface development.
+
+## Author
+
+Developed as part of a Java Full Stack Development project.
